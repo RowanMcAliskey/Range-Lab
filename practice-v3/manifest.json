@@ -1,0 +1,10 @@
+{
+  "name": "RangeLab 3",
+  "short_name": "RangeLab",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#123d33",
+  "background_color": "#f7f8f3",
+  "icons": [{ "src": "mark.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
